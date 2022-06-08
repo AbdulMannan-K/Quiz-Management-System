@@ -70,6 +70,10 @@ namespace Quiz_Management_System.Migrations
                     b.Property<string>("CourseName")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("password")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int?>("teacherId")
                         .HasColumnType("int");
 
@@ -220,6 +224,10 @@ namespace Quiz_Management_System.Migrations
                         .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ReportNumber"), 1L, 1);
+
+                    b.Property<string>("ReportStatement")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("studentId")
                         .HasColumnType("int");
